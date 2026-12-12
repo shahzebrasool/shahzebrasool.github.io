@@ -3,58 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Surah Yaseen with 7 Mubeen – Offline Android App by Shahzaib Rasool</title>
-<meta name="description" content="Read Surah Yaseen with the Seven Mubeen wazifa. Every round restarts from Ayah 1 and stops at the next Mubeen. Offline, lightweight Android app by Shahzaib Rasool.">
-<meta property="og:title" content="Surah Yaseen with 7 Mubeen">
-<meta property="og:description" content="Read Surah Yaseen with the Seven Mubeen wazifa, offline.">
+<title>Surah Yaseen with 7 Mubeen – Free PDF &amp; Android App | سورہ یٰسین سات مبین</title>
+<meta name="description" content="Read Surah Yaseen with the 7 Mubeen wazifa. Free PDF download (Madinah Mushaf text, English &amp; Urdu method) and an offline Android app. Every round starts from Ayah 1 and stops at the next Mubeen.">
+<meta name="keywords" content="Surah Yaseen 7 Mubeen, Surah Yaseen with Mubeen PDF, 7 Mubeen wazifa, Yasin 7 Mubeen, سورہ یٰسین سات مبین, سورة يس, Surah Yasin PDF">
+<meta name="author" content="Shahzaib Rasool">
+<link rel="canonical" href="https://shahzebrasool.github.io/">
+<link rel="icon" href="app-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Surah Yaseen with 7 Mubeen – Free PDF & Android App">
+<meta property="og:description" content="The 7 Mubeen wazifa of Surah Yaseen: free PDF and offline Android app, with English and Urdu instructions.">
 <meta property="og:image" content="https://shahzebrasool.github.io/feature-graphic.png">
 <meta property="og:url" content="https://shahzebrasool.github.io/">
-<link rel="icon" href="app-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://shahzebrasool.github.io/#website",
+      "url": "https://shahzebrasool.github.io/",
+      "name": "Surah Yaseen with 7 Mubeen",
+      "inLanguage": ["en", "ur"],
+      "publisher": { "@type": "Person", "name": "Shahzaib Rasool" }
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Surah Yaseen with Seven Mubeen (PDF)",
+      "url": "https://shahzebrasool.github.io/surah-yaseen-7-mubeen.pdf",
+      "encodingFormat": "application/pdf",
+      "inLanguage": ["ar", "en", "ur"],
+      "author": { "@type": "Person", "name": "Shahzaib Rasool" },
+      "image": "https://shahzebrasool.github.io/page-preview.jpg",
+      "description": "Surah Yaseen with the 7 Mubeen wazifa: seven rounds, complete recitation, Durood Ibrahim and virtues. Madinah Mushaf Uthmani text with English and Urdu instructions."
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Surah Yaseen with 7 Mubeen",
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "BookApplication",
+      "url": "https://play.google.com/store/apps/details?id=com.shahzaibrasool.surahyaseenmubeen",
+      "author": { "@type": "Person", "name": "Shahzaib Rasool" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What are the 7 Mubeen in Surah Yaseen?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The word Mubeen appears in Surah Yaseen in seven places: Ayahs 12, 17, 24, 47, 60, 69 and 77." } },
+        { "@type": "Question", "name": "How is Surah Yaseen read with 7 Mubeen?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Read from the beginning and stop at the first Mubeen (Ayah 12). Start again from the beginning and stop at the second Mubeen (Ayah 17), and continue in the same way up to the seventh Mubeen (Ayah 77). Then recite the whole surah once. Recite Durood Ibrahim before and after, and make du'a." } },
+        { "@type": "Question", "name": "Is the Surah Yaseen 7 Mubeen PDF free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The PDF can be downloaded free from this page, and the Android app is free on Google Play." } }
+      ]
+    }
+  ]
+}
+</script>
+
 <style>
-  :root { --emerald:#0B4D3B; --dark:#08372A; --gold:#D4AF5A; --gold-light:#F2D78B; --cream:#FBF5E6; --ink:#2B2416; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:17px/1.6 Georgia, "Times New Roman", serif; color:var(--ink); background:var(--cream); }
-  .hero { background:radial-gradient(circle at 50% 35%, #13684F, var(--emerald) 60%, var(--dark)); color:var(--cream); text-align:center; padding:56px 20px 48px; }
-  .hero img.icon { width:112px; height:112px; border-radius:26px; box-shadow:0 8px 30px #0006; }
-  .hero h1 { color:var(--gold-light); font-size:2.1rem; margin:18px 0 4px; }
-  .hero p.tag { margin:0 auto 26px; max-width:560px; opacity:.9; }
-  .play { display:inline-block; background:var(--gold); color:var(--dark); font-weight:700; text-decoration:none; padding:13px 28px; border-radius:30px; font-family:system-ui, sans-serif; }
-  .play:hover { background:var(--gold-light); }
-  main { max-width:820px; margin:0 auto; padding:36px 20px 20px; }
-  h2 { color:var(--emerald); border-bottom:1px solid #D4AF5A66; padding-bottom:4px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:14px; }
-  .card { background:#fff; border:1px solid #D4AF5A44; border-radius:14px; padding:16px 18px; }
-  .card b { color:var(--emerald); }
-  table { width:100%; border-collapse:collapse; background:#fff; }
-  th, td { padding:8px 10px; border:1px solid #D4AF5A44; text-align:left; }
-  th { background:#0B4D3B0F; }
-  img.feature { width:100%; border-radius:14px; margin-top:8px; }
-  footer { text-align:center; padding:30px 20px 40px; font-size:.9rem; opacity:.8; }
-  footer a { color:var(--emerald); }
+  :root { --emerald:#0B6B4F; --dark:#08372A; --mint:#E4F3EB; --gold:#C9A54C; --gold-l:#F2D78B; --cream:#FBF5E6; --ink:#1F1A10; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.65 Georgia, "Times New Roman", serif; color: var(--ink); background: #FFFEFA; }
+  a { color: var(--emerald); }
+  @font-face { font-family: "Noto Nastaliq Urdu"; src: url("noto-nastaliq-urdu.woff2") format("woff2"); font-display: swap; }
+  ol.ur { list-style-type: urdu; }
+  .ur, [lang="ur"] { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", serif; direction: rtl; line-height: 2.2; }
+  .hero { background: radial-gradient(circle at 50% 30%, #14805F, #0B5A44 60%, var(--dark)); color: var(--cream); text-align: center; padding: 48px 20px 42px; }
+  .hero img { width: 104px; height: 104px; border-radius: 24px; box-shadow: 0 8px 28px #0006; }
+  .hero h1 { color: var(--gold-l); font-size: 2rem; margin: 16px 0 2px; line-height: 1.25; }
+  .hero .ur { color: var(--gold-l); font-size: 1.35rem; margin: 0 0 8px; }
+  .hero p { max-width: 620px; margin: 0 auto 22px; opacity: .92; }
+  .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 13px 26px; border-radius: 30px; font: 700 16px system-ui, sans-serif; text-decoration: none; }
+  .btn.gold { background: var(--gold); color: var(--dark); }
+  .btn.outline { border: 2px solid var(--gold-l); color: var(--gold-l); }
+  main { max-width: 860px; margin: 0 auto; padding: 30px 20px 10px; }
+  h2 { color: var(--emerald); border-bottom: 1px solid #C9A54C66; padding-bottom: 4px; margin-top: 38px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; align-items: start; }
+  .card { background: #fff; border: 1px solid #C9A54C44; border-radius: 14px; padding: 16px 18px; }
+  .shot { width: 100%; border-radius: 12px; border: 1px solid #C9A54C55; box-shadow: 0 4px 18px #0001; }
+  table { width: 100%; border-collapse: collapse; background: #fff; }
+  th, td { padding: 8px 10px; border: 1px solid #C9A54C44; text-align: left; }
+  th { background: var(--mint); }
+  .memorial { background: #FCF4DC; border: 1px solid var(--gold); border-radius: 14px; padding: 20px; text-align: center; }
+  .memorial .name { font-size: 1.35rem; font-weight: 700; color: var(--emerald); letter-spacing: .5px; }
+  .memorial .dua { font-size: 1.5rem; color: var(--dark); direction: rtl; margin: 10px 0 4px; }
+  details { background: #fff; border: 1px solid #C9A54C44; border-radius: 10px; padding: 10px 14px; margin: 8px 0; }
+  summary { font-weight: 700; cursor: pointer; color: var(--dark); }
+  footer { text-align: center; padding: 30px 20px 40px; font-size: .9rem; opacity: .85; }
+  .small { font-size: .88rem; opacity: .85; }
 </style>
 </head>
 <body>
-<section class="hero">
-  <img class="icon" src="app-icon.png" alt="Surah Yaseen with 7 Mubeen app icon">
+
+<header class="hero">
+  <img src="app-icon.png" alt="Surah Yaseen with 7 Mubeen icon" width="104" height="104">
   <h1>Surah Yaseen with 7 Mubeen</h1>
-  <p class="tag">Read Surah Yaseen with the Seven Mubeen wazifa, exactly as it is practised. Every round starts again from Ayah&nbsp;1 and stops at the next Mubeen.</p>
-  <a class="play" href="https://play.google.com/store/apps/details?id=com.shahzaibrasool.surahyaseenmubeen">Get it on Google Play</a>
-</section>
+  <div class="ur" lang="ur">سات مبین کے ساتھ سورۃ یٰسین</div>
+  <p>The complete 7 Mubeen wazifa of Surah Yaseen: every round starts again from Ayah&nbsp;1 and stops at the next Mubeen, followed by one full recitation. Free PDF and an offline Android app.</p>
+  <div class="btns">
+    <a class="btn gold" href="surah-yaseen-7-mubeen.pdf" download>⬇ Download free PDF</a>
+    <a class="btn outline" href="https://play.google.com/store/apps/details?id=com.shahzaibrasool.surahyaseenmubeen">Get the Android app</a>
+  </div>
+</header>
 
 <main>
-  <img class="feature" src="feature-graphic.png" alt="Surah Yaseen with Seven Mubeen">
 
-  <h2>Features</h2>
+  <h2>Surah Yaseen 7 Mubeen PDF</h2>
   <div class="grid">
-    <div class="card"><b>Seven Mubeen shortcuts</b><br>Jump straight to any round. The app always shows which round you are in and where to stop.</div>
-    <div class="card"><b>Read your way</b><br>Page by page, turning right to left like a printed mushaf, or continuous scrolling.</div>
-    <div class="card"><b>Clear text</b><br>Pinch or double-tap to zoom, with pages re-drawn sharply.</div>
-    <div class="card"><b>Picks up where you left off</b><br>Your last page is remembered automatically.</div>
-    <div class="card"><b>Offline reading</b><br>The complete booklet is built in. Read anywhere, without internet.</div>
-    <div class="card"><b>Light and fast</b><br>Small download, quick to open and smooth on older phones.</div>
+    <div>
+      <p>A 52-page booklet laid out like a printed mushaf, with clear text, ruled lines and every round on its own page. The Mubeen where you stop is highlighted in gold.</p>
+      <ul>
+        <li>Method of the wazifa in English and Urdu</li>
+        <li>Seven Mubeen rounds (Ayah 12, 17, 24, 47, 60, 69, 77)</li>
+        <li>Complete recitation of Surah Yaseen (83 ayahs)</li>
+        <li>Durood Ibrahim with translation</li>
+        <li>Virtues of Surah Yaseen with references</li>
+      </ul>
+      <p class="small">Qur’an text: Uthmani script of the Madinah Mushaf (King Fahd Glorious Qur’an Printing Complex), reproduced without alteration.</p>
+      <p><a class="btn gold" href="surah-yaseen-7-mubeen.pdf" download>⬇ Download PDF (1 MB)</a></p>
+    </div>
+    <img class="shot" src="page-preview.jpg" alt="Page from the Surah Yaseen 7 Mubeen PDF showing the first Mubeen round" width="410" height="580" loading="lazy">
   </div>
 
-  <h2>The Seven Mubeen</h2>
+  <h2>How to read Surah Yaseen with 7 Mubeen</h2>
+  <ol>
+    <li>Begin Surah Yaseen from the start and stop at the first Mubeen (Ayah 12).</li>
+    <li>Start again from the beginning and stop at the second Mubeen (Ayah 17).</li>
+    <li>Continue the same way, each time from the beginning, until the seventh Mubeen (Ayah 77).</li>
+    <li>Then recite the whole of Surah Yaseen once, without stopping.</li>
+  </ol>
+  <p>Recite Durood Ibrahim before and after, then make du‘a to Allah with humility and sincerity.</p>
+
+  <div class="card" lang="ur" dir="rtl">
+    <h3 class="ur" style="margin:0;color:var(--emerald)">سات مبین کے ساتھ سورۃ یٰسین پڑھنے کا طریقہ</h3>
+    <ol class="ur">
+      <li>سورۃ یٰسین شروع سے پڑھیں اور پہلے مبین (آیت ۱۲) پر رک جائیں۔</li>
+      <li>پھر دوبارہ شروع سے پڑھیں اور دوسرے مبین (آیت ۱۷) پر رک جائیں۔</li>
+      <li>اسی طرح ہر بار شروع سے پڑھتے ہوئے ساتویں مبین (آیت ۷۷) تک پہنچیں۔</li>
+      <li>اس کے بعد پوری سورۃ یٰسین ایک مرتبہ بغیر رکے پڑھیں۔</li>
+    </ol>
+    <p class="ur">تلاوت سے پہلے اور بعد میں درودِ ابراہیمی پڑھیں، پھر عاجزی اور اخلاص کے ساتھ دعا کریں۔</p>
+  </div>
+
+  <h2>The seven Mubeen of Surah Yaseen</h2>
   <table>
     <tr><th>Round</th><th>Read from</th><th>Stop at</th></tr>
     <tr><td>Mubeen 1</td><td>Ayah 1</td><td>Ayah 12</td></tr>
@@ -66,11 +161,40 @@
     <tr><td>Mubeen 7</td><td>Ayah 1</td><td>Ayah 77</td></tr>
     <tr><td>Complete recitation</td><td>Ayah 1</td><td>Ayah 83</td></tr>
   </table>
+
+  <h2>The Android app</h2>
+  <div class="grid">
+    <div class="card"><b>Seven Mubeen shortcuts.</b> Jump to any round; the app shows which round you are in and where to stop.</div>
+    <div class="card"><b>Read your way.</b> Page by page (right to left, like a mushaf) or continuous scrolling, with pinch-to-zoom.</div>
+    <div class="card"><b>Remembers your page</b> and reads fully offline. Small, fast and smooth on older phones.</div>
+  </div>
+  <p><a class="btn gold" href="https://play.google.com/store/apps/details?id=com.shahzaibrasool.surahyaseenmubeen">Get it on Google Play</a></p>
+
+  <h2>In loving memory</h2>
+  <div class="memorial">
+    <div>This work is dedicated to the memory of the compiler’s late father</div>
+    <div class="name">Engineer Rasool Bakhsh Bhatti, Advocate</div>
+    <div class="ur" lang="ur">انجینئر رسول بخش بھٹی ایڈووکیٹ</div>
+    <p>Please remember him in your du‘a. May Allah forgive him, have mercy on him and grant him a high place in Jannat al-Firdaws. Ameen.</p>
+    <div class="dua" lang="ar">اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ</div>
+    <div class="small">Sahih Muslim 963</div>
+  </div>
+
+  <h2>Questions</h2>
+  <details open><summary>What are the 7 Mubeen in Surah Yaseen?</summary>
+    <p>The word <i>Mubeen</i> appears in Surah Yaseen in seven places: Ayahs 12, 17, 24, 47, 60, 69 and 77.</p></details>
+  <details><summary>How is Surah Yaseen read with 7 Mubeen?</summary>
+    <p>Each round starts from the beginning of the surah and stops at the next Mubeen. After the seventh, the whole surah is recited once. Durood Ibrahim is recited before and after, followed by du‘a.</p></details>
+  <details><summary>Is the PDF free?</summary>
+    <p>Yes. Download it above and share it with family and friends. The Android app is free too.</p></details>
+  <details><summary>Which Qur’an text is used?</summary>
+    <p>The Uthmani script of the Madinah Mushaf from the King Fahd Glorious Qur’an Printing Complex, reproduced without alteration. If you notice any mistake, please report it so it can be corrected.</p></details>
+
 </main>
 
 <footer>
-  Developed by <strong>Shahzaib Rasool</strong><br>
-  <a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:shahzaib.rasool786@gmail.com">Contact</a>
+  Compiled by <strong>Shahzaib Rasool</strong> · <span lang="ur" class="ur">شاہ زیب رسول</span><br>
+  <a href="privacy-policy.html">Privacy Policy</a>
 </footer>
 </body>
 </html>
